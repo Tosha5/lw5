@@ -10,10 +10,6 @@ use ChocolateShop\Snacks\CaramelBar;
 use ChocolateShop\Snacks\FruitTruffle;
 use ChocolateShop\Snacks\NutCluster;
 
-/**
- * Фабрика магазина: добавляет собственные виды сладостей,
- * остальные типы создаёт базовая фабрика.
- */
 class ShopChocolateFactory extends ChocolateFactory
 {
     protected function createSnack(string $type): Snack
