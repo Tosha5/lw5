@@ -1,8 +1,0 @@
-<?xml version="1.0"?>
-<ruleset name="ChocolateFactory">
-    <description>Стандарт кодирования библиотеки ChocolateFactory</description>
-    <file>src</file>
-    <rule ref="PSR12"/>
-    <arg name="colors"/>
-    <arg value="sp"/>
-</ruleset>
